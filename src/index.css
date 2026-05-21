@@ -1,0 +1,514 @@
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+  font-family:Arial, Helvetica, sans-serif;
+}
+
+body{
+  background:#f4f7fb;
+}
+
+/* =========================
+LOGIN PAGE
+========================= */
+
+.login-container{
+
+  min-height:100vh;
+
+  display:flex;
+
+  justify-content:center;
+
+  align-items:center;
+
+  background:linear-gradient(
+    135deg,
+    #4f46e5,
+    #7c3aed
+  );
+}
+
+.login-card{
+
+  background:white;
+
+  padding:40px;
+
+  border-radius:15px;
+
+  width:90%;
+
+  max-width:400px;
+
+  box-shadow:0 5px 20px rgba(0,0,0,0.2);
+
+}
+
+.login-card h1{
+
+  text-align:center;
+
+  margin-bottom:20px;
+
+  color:#4f46e5;
+}
+
+.login-card input,
+.login-card select{
+
+  width:100%;
+
+  padding:12px;
+
+  margin-top:10px;
+
+  border:1px solid #ccc;
+
+  border-radius:8px;
+
+  font-size:16px;
+
+}
+
+.login-card button{
+
+  width:100%;
+
+  padding:12px;
+
+  margin-top:15px;
+
+  border:none;
+
+  border-radius:8px;
+
+  background:#4f46e5;
+
+  color:white;
+
+  font-size:16px;
+
+  cursor:pointer;
+
+  transition:0.3s;
+}
+
+.login-card button:hover{
+
+  background:#3730a3;
+}
+
+/* =========================
+DASHBOARD
+========================= */
+
+.dashboard{
+
+  display:flex;
+
+  min-height:100vh;
+}
+
+/* =========================
+SIDEBAR
+========================= */
+
+.sidebar{
+
+  width:250px;
+
+  background:#111827;
+
+  color:white;
+
+  padding:20px;
+
+}
+
+.sidebar h2{
+
+  margin-bottom:30px;
+
+  text-align:center;
+
+}
+
+.sidebar ul{
+
+  list-style:none;
+}
+
+.sidebar li{
+
+  padding:15px;
+
+  border-radius:8px;
+
+  margin-bottom:10px;
+
+  cursor:pointer;
+
+  transition:0.3s;
+}
+
+.sidebar li:hover{
+
+  background:#374151;
+}
+
+/* =========================
+MAIN CONTENT
+========================= */
+
+.main-content{
+
+  flex:1;
+
+  padding:20px;
+}
+
+/* =========================
+TOPBAR
+========================= */
+
+.topbar{
+
+  display:flex;
+
+  justify-content:space-between;
+
+  align-items:center;
+
+  margin-bottom:20px;
+
+  flex-wrap:wrap;
+
+  gap:10px;
+}
+
+.topbar h1{
+
+  color:#111827;
+}
+
+.logout-btn{
+
+  background:#ef4444;
+
+  color:white;
+
+  border:none;
+
+  padding:10px 20px;
+
+  border-radius:8px;
+
+  cursor:pointer;
+}
+
+/* =========================
+BUTTONS
+========================= */
+
+button{
+
+  padding:10px 15px;
+
+  border:none;
+
+  border-radius:8px;
+
+  background:#4f46e5;
+
+  color:white;
+
+  cursor:pointer;
+
+  transition:0.3s;
+}
+
+button:hover{
+
+  background:#3730a3;
+}
+
+/* =========================
+CARDS
+========================= */
+
+.expense-card{
+
+  background:white;
+
+  padding:20px;
+
+  border-radius:12px;
+
+  margin-bottom:15px;
+
+  box-shadow:0 2px 10px rgba(0,0,0,0.1);
+}
+
+.expense-card h3{
+
+  margin-bottom:10px;
+}
+
+/* =========================
+FORMS
+========================= */
+
+.expense-form{
+
+  background:white;
+
+  padding:20px;
+
+  border-radius:12px;
+
+  margin-bottom:20px;
+
+  display:flex;
+
+  gap:10px;
+
+  flex-wrap:wrap;
+
+  box-shadow:0 2px 10px rgba(0,0,0,0.1);
+}
+
+.expense-form input{
+
+  flex:1;
+
+  min-width:200px;
+
+  padding:10px;
+
+  border:1px solid #ccc;
+
+  border-radius:8px;
+}
+
+/* =========================
+MOBILE RESPONSIVE
+========================= */
+
+@media(max-width:768px){
+
+  .dashboard{
+
+    flex-direction:column;
+  }
+
+  .sidebar{
+
+    width:100%;
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+  }
+
+  .sidebar ul{
+
+    display:flex;
+
+    gap:10px;
+
+    flex-wrap:wrap;
+
+    justify-content:center;
+  }
+
+  .main-content{
+
+    padding:10px;
+  }
+
+  .topbar{
+
+    flex-direction:column;
+
+    align-items:flex-start;
+  }
+
+  .expense-form{
+
+    flex-direction:column;
+  }
+
+  .expense-form input{
+
+    width:100%;
+  }
+
+}
+/* =========================
+POPUP NOTIFICATION
+========================= */
+
+.popup-notification{
+
+  position:fixed;
+
+  top:20px;
+
+  right:20px;
+
+  background:#111827;
+
+  color:white;
+
+  padding:20px;
+
+  border-radius:12px;
+
+  box-shadow:0 5px 20px rgba(0,0,0,0.3);
+
+  z-index:999;
+
+  width:300px;
+
+  animation:slideIn 0.5s ease;
+}
+
+.popup-notification h3{
+
+  margin-bottom:10px;
+}
+
+@keyframes slideIn{
+
+  from{
+
+    transform:
+    translateX(100%);
+
+    opacity:0;
+  }
+
+  to{
+
+    transform:
+    translateX(0);
+
+    opacity:1;
+  }
+
+}
+
+@media(max-width:768px){
+
+  .popup-notification{
+
+    width:90%;
+
+    right:5%;
+
+    top:10px;
+  }
+
+}
+/* =========================
+CHAT
+========================= */
+
+.chat-container{
+
+  background:white;
+
+  padding:20px;
+
+  border-radius:12px;
+
+  box-shadow:0 2px 10px rgba(0,0,0,0.1);
+
+}
+
+.chat-box{
+
+  height:400px;
+
+  overflow-y:auto;
+
+  border:1px solid #ddd;
+
+  padding:15px;
+
+  border-radius:10px;
+
+  margin-top:20px;
+
+  margin-bottom:20px;
+
+  background:#f9fafb;
+
+}
+
+.my-message{
+
+  background:#4f46e5;
+
+  color:white;
+
+  padding:10px;
+
+  border-radius:10px;
+
+  margin-bottom:10px;
+
+  margin-left:auto;
+
+  width:fit-content;
+
+  max-width:70%;
+}
+
+.other-message{
+
+  background:#e5e7eb;
+
+  padding:10px;
+
+  border-radius:10px;
+
+  margin-bottom:10px;
+
+  width:fit-content;
+
+  max-width:70%;
+}
+
+.chat-input{
+
+  display:flex;
+
+  gap:10px;
+}
+
+.chat-input input{
+
+  flex:1;
+
+  padding:12px;
+
+  border:1px solid #ccc;
+
+  border-radius:8px;
+
+}
+
+@media(max-width:768px){
+
+  .chat-box{
+
+    height:300px;
+
+  }
+
+}
